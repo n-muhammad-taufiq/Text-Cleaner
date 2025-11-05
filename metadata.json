@@ -1,0 +1,5 @@
+{
+  "name": "Paragraph & Text Cleaner",
+  "description": "A simple tool to clean up your text by removing intra-paragraph line breaks and specific symbols (✓), while preserving paragraph structure with a clean, single-line gap.",
+  "requestFramePermissions": []
+}
